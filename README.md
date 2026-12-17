@@ -1,6 +1,17 @@
-# Smart Waste Management System
+﻿# Smart Waste Management System
 
 A MERN-stack application that allows citizens to report garbage-filled areas and municipal administrators to manage waste collection requests.
+
+## Live Deployment
+
+The application is deployed and accessible online.
+- Live Application: https://smart-waste-management-frontend-dgfc.onrender.com
+- Backend API Health Check: https://smart-waste-management-3f61.onrender.com/api/health
+
+**Deployment Technologies:**
+- Frontend: Render Static Site
+- Backend: Render Web Service
+- Database: MongoDB Atlas
 
 ## Features
 
@@ -13,11 +24,12 @@ A MERN-stack application that allows citizens to report garbage-filled areas and
 ### Admin
 - View all citizens' reports.
 - Filter reports by status.
-- Update report status: `Reported` → `In Progress` → `Collected`.
+- Update report status: `Reported` -> `In Progress` -> `Collected`.
 - Delete reports.
 - View counts for each report status.
 
 ## Technologies Used
+
 - React + Vite
 - React Router
 - Node.js
@@ -31,15 +43,16 @@ A MERN-stack application that allows citizens to report garbage-filled areas and
 
 ```text
 Smart-Waste-Management/
-├── client/
-├── server/
-├── documentation/
-├── ss/
-├── .gitignore
-└── README.md
+|-- client/
+|-- server/
+|-- documentation/
+|-- screenshots/
+|-- .gitignore
+\-- README.md
 ```
 
 ## Requirements
+
 - Node.js 20.19+ or 22.12+
 - MongoDB Community Server running locally, or MongoDB Atlas
 - npm
@@ -142,7 +155,7 @@ The Admin reports endpoint also supports status filtering using a query paramete
 {
   "name": "Anita Kumar",
   "email": "anita@example.com",
-  "password": "Anita123!"
+  "password": "Anita123"
 }
 ```
 
@@ -151,7 +164,7 @@ The Admin reports endpoint also supports status filtering using a query paramete
 ```json
 {
   "email": "anita@example.com",
-  "password": "Anita123!"
+  "password": "Anita123"
 }
 ```
 
@@ -179,7 +192,7 @@ The Admin reports endpoint also supports status filtering using a query paramete
 - **Admin:** `admin@example.com`
 - **User:** Create an account through the registration page.
 
-The Admin password is configured through the backend `.env` file. Use private test credentials when demonstrating the application.
+The Admin password is configured through the backend environment variables. Use private test credentials when demonstrating the application.
 
 Do not commit real passwords, JWT tokens or environment secrets to a public repository.
 
@@ -203,13 +216,11 @@ Refer to `documentation/AI-Prompts.md` for the prompts and verification notes.
 
 Generated code was reviewed and tested before being used in the application.
 
-## Deployment Status
+## Deployment
 
-The application has been configured and tested locally using MongoDB Community Server.
+The application is deployed using MongoDB Atlas, Render Web Services and Render Static Sites.
 
-Deployment using MongoDB Atlas and suitable hosting services is a future step.
-
-For deployment, configure the following environment variables:
+The following environment variables are configured for deployment.
 
 **Backend:**
 - `PORT`
@@ -224,17 +235,21 @@ For deployment, configure the following environment variables:
 **Frontend:**
 - `VITE_API_URL`
 
-Never upload `.env` files or `node_modules` to GitHub.
+Never upload `.env` files, credentials or `node_modules` to GitHub.
+
+## Testing
+
+The deployed application was tested for:
+
+- User registration and login.
+- Waste report creation.
+- Viewing personal reports.
+- Admin authentication and dashboard access.
+- Viewing and filtering all reports.
+- Updating report statuses.
+- React page navigation and direct page refresh.
 
 ## Screenshots
 
-The `ss/` folder contains screenshots demonstrating the application's main features.
+The `screenshots/` folder contains screenshots demonstrating the application's main features.
 
-Recommended screenshots:
-
-1. `01-login.png`
-2. `02-register.png`
-3. `03-report-garbage.png`
-4. `04-my-reports.png`
-5. `05-admin-dashboard.png`
-6. `06-admin-status-filter.png`

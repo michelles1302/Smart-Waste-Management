@@ -4,7 +4,7 @@
     "name": "Smart Waste Management API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "60774801",
-    "_collection_link": "https://go.postman.co/collection/60774801-eff6b91e-4df9-4e4a-95fc-40203aa469e4?source=collection_link"
+    "_collection_link": "https://go.postman.co/collection/607740801-eff6b91e-4df9-4e4a-95fc-40203aa469e4?source=collection_link"
   },
   "item": [
     {
@@ -150,7 +150,7 @@
       "response": []
     },
     {
-      "name": "Create a garbage report through Postman",
+      "name": "Create a garbage report",
       "protocolProfileBehavior": {
         "disableCookies": false,
         "followRedirects": true,
@@ -312,7 +312,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"Mic*Mon12345\"\r\n}",
+          "raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"{{adminPassword}}\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -359,7 +359,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"Mic*Mon12345\"\r\n}",
+          "raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"{{adminPassword}}\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
